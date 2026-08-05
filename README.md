@@ -17,3 +17,14 @@ ThaiPulse собирает свежие посты об аренде из Telegr
 
 ### Технологии
 Python · Django · Telethon · PostgreSQL · Cloudflare
+
+## Практический гид по аренде жилья в Таиланде
+
+Полная HTML-версия с отдельными материалами по районам, расходам и безопасности:
+
+- [Thailand Rental Guide 2026](https://dzheronimo.github.io/thai4us-showcase/)
+- [Аренда кондо в Паттайе](https://dzheronimo.github.io/thai4us-showcase/pattaya.html)
+- [Районы Пхукета для аренды](https://dzheronimo.github.io/thai4us-showcase/phuket.html)
+- [Скрытые расходы аренды](https://dzheronimo.github.io/thai4us-showcase/costs.html)
+- [Чеклист безопасной аренды](https://dzheronimo.github.io/thai4us-showcase/safety.html)
+
