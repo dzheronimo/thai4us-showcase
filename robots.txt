@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dzheronimo.github.io/thai4us-showcase/sitemap.xml
